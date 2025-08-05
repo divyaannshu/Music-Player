@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    background-color: black;
+    color: #fff;
+    overflow: hidden;
+}
+
+.player {
+    display: flex;
+    flex: 1;
+    width: 100%;
+}
+
+.sidebar {
+    width: 250px;
+    background: #000;
+    padding: 20px;
+}
+
+.sidebar .logo {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+
+.sidebar nav ul {
+    list-style: none;
+}
+
+.sidebar nav li {
+    margin: 15px 0;
+}
+.sidebar nav li i{
+    margin-right: 15px;
+    
+}
+
+.sidebar nav a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar nav a:hover {
+    color: #fff;
+}
+.sidebar .copyright{
+    position: fixed;
+    bottom: 0;
+    margin-bottom: 5px;
+    margin-left: -15px;
+    
+}
+
+.main {
+    flex: 1;
+    padding: 12rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.main h1{
+    position: fixed;
+    top: 0;
+    left: 0;
+    
+}
+
+.now-playing {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.now-playing img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 30px;
+    border-radius: 8px;
+}
+
+.track-info h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.track-info h3 {
+    font-size: 1.2rem;
+    color: #b3b3b3;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: #1db954;
+    font-size: 2rem;
+    margin: 0 10px;
+    cursor: pointer;
+}
+.controls button #play{
+    font-size: 1rem;
+}
+.progress-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.progress-container input[type="range"] {
+    flex: 1;
+    margin: 0 10px;
+}
+
+.progress-container span {
+    font-size: 0.9rem;
+    color: #b3b3b3;
+}
